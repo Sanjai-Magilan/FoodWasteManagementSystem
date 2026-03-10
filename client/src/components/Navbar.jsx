@@ -1,22 +1,41 @@
 import { NavLink } from 'react-router-dom';
 import { ChartNoAxesCombined } from 'lucide-react';
+import { useAuth } from '../context/AuthContext';
 
-const navItems = [
-  { label: 'Dashboard', path: '/' },
-  { label: 'Waste Analytics', path: '/waste-analytics' },
-  { label: 'Upload Surplus', path: '/upload-surplus' },
-  { label: 'NGO Panel', path: '/ngo-panel' }
-];
+const roleNav = {
+  hotel: [
+    { label: 'Dashboard', path: '/hotel/dashboard' },
+    { label: 'Upload Food', path: '/hotel/upload' },
+    { label: 'Reports', path: '/reports' }
+  ],
+  ngo: [
+    { label: 'Dashboard', path: '/ngo/dashboard' },
+    { label: 'Reports', path: '/reports' }
+  ],
+  admin: [
+    { label: 'Dashboard', path: '/admin/dashboard' },
+    { label: 'Reports', path: '/reports' }
+  ]
+};
 
 function Navbar() {
+  const { user, logout } = useAuth();
+
+  if (!user) {
+    return null;
+  }
+
+  const items = roleNav[user.role] || [];
+
   return (
     <header className="topbar">
       <div className="brand-wrap">
         <ChartNoAxesCombined size={20} />
-        <span>Smart Food Waste Management</span>
+        <span>Food Waste Redistribution Platform</span>
       </div>
+
       <nav className="nav-links">
-        {navItems.map((item) => (
+        {items.map((item) => (
           <NavLink
             key={item.path}
             to={item.path}
@@ -26,6 +45,13 @@ function Navbar() {
           </NavLink>
         ))}
       </nav>
+
+      <div className="auth-user">
+        <span className="role-badge">{user.role}</span>
+        <button className="logout-btn" onClick={logout}>
+          Logout
+        </button>
+      </div>
     </header>
   );
 }
