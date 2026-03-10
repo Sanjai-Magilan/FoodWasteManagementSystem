@@ -1,0 +1,70 @@
+{
+  "wasteData": {
+    "todayWasteKg": 128,
+    "weeklyWasteKg": 774,
+    "mostWastedItem": "Rice",
+    "weeklyTrend": [
+      92,
+      105,
+      118,
+      101,
+      125,
+      116,
+      117
+    ],
+    "categories": {
+      "Rice": 280,
+      "Curry": 180,
+      "Bread": 140,
+      "Vegetables": 174
+    },
+    "aiRecommendations": {
+      "Rice": "180 servings",
+      "Curry": "160 servings",
+      "Bread": "150 servings"
+    }
+  },
+  "surplusListings": [
+    {
+      "id": "sup-1773135996254",
+      "restaurantName": "MKCE hotel",
+      "foodType": "Rice",
+      "quantity": 10,
+      "pickupDeadline": "23:00",
+      "location": "karur",
+      "distanceKm": 4.6,
+      "status": "Available"
+    },
+    {
+      "id": "sup-101",
+      "restaurantName": "Green Leaf Bistro",
+      "foodType": "Rice",
+      "quantity": 28,
+      "pickupDeadline": "19:30",
+      "location": "MG Road, Bengaluru",
+      "distanceKm": 2.4,
+      "status": "Pickup Accepted",
+      "acceptedBy": "Hope Relief NGO"
+    },
+    {
+      "id": "sup-102",
+      "restaurantName": "Sunrise Diner",
+      "foodType": "Bread",
+      "quantity": 18,
+      "pickupDeadline": "20:15",
+      "location": "Indiranagar, Bengaluru",
+      "distanceKm": 3.1,
+      "status": "Available"
+    },
+    {
+      "id": "sup-103",
+      "restaurantName": "Spice Route Kitchen",
+      "foodType": "Curry",
+      "quantity": 22,
+      "pickupDeadline": "21:00",
+      "location": "Koramangala, Bengaluru",
+      "distanceKm": 4.5,
+      "status": "Available"
+    }
+  ]
+}

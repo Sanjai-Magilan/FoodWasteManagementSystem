@@ -1,0 +1,11 @@
+{
+  "name": "smart-food-waste-management-system",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "dev": "sh -c 'npm run dev:server & npm run dev:client'",
+    "start": "npm --prefix server run start"
+  }
+}
